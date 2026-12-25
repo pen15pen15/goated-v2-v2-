@@ -56,7 +56,7 @@ void AlchemyLookAndFeel::drawRotarySlider(juce::Graphics& g, int x, int y, int w
 void XYRemixPad::paint(juce::Graphics& g)
 {
     auto b = getLocalBounds().toFloat();
-    g.setGradientColour(juce::ColourGradient(juce::Colour(0xff101924), 0, 0, juce::Colour(0xff1a2c40), b.getWidth(), b.getHeight(), false));
+    g.setGradientFill(juce::ColourGradient(juce::Colour(0xff101924), 0, 0, juce::Colour(0xff1a2c40), b.getWidth(), b.getHeight(), false));
     g.fillRoundedRectangle(b, 10.0f);
     g.setColour(kPanelHi.brighter(0.25f));
     g.drawRoundedRectangle(b.reduced(0.5f), 10.0f, 1.5f);
@@ -437,7 +437,7 @@ void GoatedV2AudioProcessorEditor::timerCallback()
 
 void GoatedV2AudioProcessorEditor::paint(juce::Graphics& g)
 {
-    g.setGradientColour(juce::ColourGradient(kBgDark.brighter(0.08f), 0, 0, kBgDark, 0, (float)getHeight(), false));
+    g.setGradientFill(juce::ColourGradient(kBgDark.brighter(0.08f), 0, 0, kBgDark, 0, (float)getHeight(), false));
     g.fillAll();
 
     // Top aluminum bar
