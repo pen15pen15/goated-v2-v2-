@@ -378,6 +378,7 @@ GoatedV2AudioProcessorEditor::GoatedV2AudioProcessorEditor(GoatedV2AudioProcesso
     refreshBrowseList();
     refreshMutateHistory();
     switchTab(0);
+    resized();
     startTimerHz(25);
 }
 
