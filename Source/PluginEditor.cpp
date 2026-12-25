@@ -44,7 +44,7 @@ void AlchemyLookAndFeel::drawRotarySlider(juce::Graphics& g, int x, int y, int w
     g.setColour(kCyan);
     g.strokePath(valArc, juce::PathStrokeType(3.5f, juce::PathStrokeType::curved, juce::PathStrokeType::rounded));
 
-    g.setGradientColour(juce::ColourGradient(kPanelHi.brighter(0.3f), cx, cy - r * 0.7f, kPanel.darker(0.3f), cx, cy + r * 0.7f, false));
+    g.setGradientFill(juce::ColourGradient(kPanelHi.brighter(0.3f), cx, cy - r * 0.7f, kPanel.darker(0.3f), cx, cy + r * 0.7f, false));
     g.fillEllipse(cx - r * 0.72f, cy - r * 0.72f, r * 1.44f, r * 1.44f);
 
     juce::Path ptr;
